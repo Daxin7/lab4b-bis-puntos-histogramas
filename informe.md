@@ -1,8 +1,8 @@
 # Informe — Puntos e histogramas: el piloto Express (Práctica 4b-bis)
 
-| Nombre        | Github | Materia                                             |
-| ------------- | :----: | --------------------------------------------------- |
-| David Jácome |        | Estadística y Porgamación para Cinecia de datos I |
+| Nombre        |                                                      Github                                                      | Materia                                             |
+| ------------- | :---------------------------------------------------------------------------------------------------------------: | --------------------------------------------------- |
+| David Jácome | [github.com/Daxin7/lab4b-bis-puntos-histogramas.git](https://github.com/Daxin7/lab4b-bis-puntos-histogramas.git)  | Estadística y Porgamación para Cinecia de datos I |
 
 
 
